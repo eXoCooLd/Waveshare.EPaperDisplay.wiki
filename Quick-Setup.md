@@ -19,6 +19,6 @@ export PATH=$PATH:/opt/dotnet
 8. reboot
 9. run dotnet --version to check if it is working
 10. Compile the example with your Display and copy the published files to the Raspberry Pi
-11. Go into the examle directora and run: dotnet Waveshare.Example.dll
+11. Go into the example directory and run: dotnet Waveshare.Example.dll
 12. Your display should start to flicer and show the image
 13. Have fun :-)
